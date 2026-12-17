@@ -19,7 +19,7 @@
 ## PRO
 
 チームモード、まとめて処理、GPU、縦型の切り抜き、高画質・4K、ロゴなしは PRO 機能です。
-解除パスワードは BOOTH で販売しています: https://kiwii333.booth.pm/items/9359291
+解除パスワードは BOOTH で販売しています（**980円の買い切り**。月額なし、アップデートしても解除されたまま）: https://kiwii333.booth.pm/items/9359291
 
 ## ライセンス
 
@@ -55,7 +55,7 @@ Requirements: Windows 10 / 11 (64-bit). ffmpeg is included, so nothing else need
 ### PRO
 
 Team mode, batch processing, GPU encoding, vertical crop, high quality / 1440p / 4K and no end logo are PRO features.
-The unlock password is sold on BOOTH (980 JPY, about 6–7 USD; BOOTH accepts international cards and PayPal): https://kiwii333.booth.pm/items/9359291
+The unlock password is sold on BOOTH as a **one-time purchase** (980 JPY, about 6–7 USD; no subscription, stays unlocked after updates; BOOTH accepts international cards and PayPal): https://kiwii333.booth.pm/items/9359291
 
 ### License
 
